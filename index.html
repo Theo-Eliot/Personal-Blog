@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘泽翰的技术博客</title>
+    <!-- 引入全局样式 -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 引入Font Awesome图标库（CDN方式，无需下载） -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <!-- 头部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo区域 -->
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-text">刘泽翰的技术博客</span>
+                    </a>
+                </div>
+
+                <!-- 导航菜单 -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">
+                                <i class="fa fa-home"></i> 首页
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">
+                                <i class="fa fa-folder-open"></i> 分类 <i class="fa fa-caret-down"></i>
+                            </a>
+                            <!-- 下拉菜单（任务书要求） -->
+                            <ul class="dropdown-menu">
+                                <li><a href="categories/cpp.html">C++</a></li>
+                                <li><a href="categories/linux.html">Linux</a></li>
+                                <li><a href="categories/golang.html">Golang</a></li>
+                                <li><a href="categories/qt.html">QT</a></li>
+                                <li><a href="categories/embedded.html">嵌入式</a></li>
+                                <li><a href="categories/life.html">生活随笔</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="archive.html" class="nav-link">
+                                <i class="fa fa-archive"></i> 归档
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                <i class="fa fa-user"></i> 关于我
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="privacy.html" class="nav-link">
+                                <i class="fa fa-shield"></i> 隐私政策
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+        <!-- 主内容区域 -->
+    <main class="main-content">
+        <div class="container">
+            <!-- 轮播图（任务书要求） -->
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://picsum.photos/id/1/1200/400" alt="C++技术分享">
+                        <div class="carousel-caption">
+                            <h3>C++17 新特性详解</h3>
+                            <p>深入探讨C++17引入的文件系统、并行算法等核心特性</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/id/2/1200/400" alt="Linux系统管理">
+                        <div class="carousel-caption">
+                            <h3>Linux 常用命令与Shell编程</h3>
+                            <p>从入门到精通，掌握Linux系统管理必备技能</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/id/3/1200/400" alt="算法刷题">
+                        <div class="carousel-caption">
+                            <h3>LeetCode 刷题笔记</h3>
+                            <p>记录算法学习历程，分享解题思路与技巧</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 轮播图指示器 -->
+                <div class="carousel-indicators">
+                    <span class="active" data-index="0"></span>
+                    <span data-index="1"></span>
+                    <span data-index="2"></span>
+                </div>
+                <!-- 轮播图左右箭头 -->
+                <button class="carousel-prev"><i class="fa fa-chevron-left"></i></button>
+                <button class="carousel-next"><i class="fa fa-chevron-right"></i></button>
+            </div>
+
+            <!-- 实时时间显示（任务书要求，自己编写程序） -->
+            <div class="time-display card">
+                <i class="fa fa-clock-o"></i> 当前时间：<span id="current-time"></span>
+            </div>
+
+            <!-- 内容布局：文章列表 + 侧边栏 -->
+            <div class="content-layout">
+                <!-- 最新文章列表 -->
+                <div class="article-list">
+                    <h2 class="section-title">最新文章</h2>
+                    
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="articles/leetcode-notes.html">LeetCode 刷题笔记：双指针技巧总结</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-06-10</span>
+                            <span><i class="fa fa-folder"></i> <a href="categories/cpp.html">C++</a></span>
+                            <span><i class="fa fa-eye"></i> 128 阅读</span>
+                        </div>
+                        <p class="article-excerpt">双指针是算法题中最常用的技巧之一，本文总结了快慢指针、左右指针、滑动窗口等常见双指针用法，并结合经典例题进行详细讲解...</p>
+                        <a href="articles/leetcode-notes.html" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="articles/interview-questions.html">面试八股文：计算机网络核心知识点</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-06-08</span>
+                            <span><i class="fa fa-folder"></i> <a href="categories/embedded.html">嵌入式</a></span>
+                            <span><i class="fa fa-eye"></i> 256 阅读</span>
+                        </div>
+                        <p class="article-excerpt">计算机网络是技术面试的必考内容，本文整理了TCP/IP协议、HTTP协议、Socket编程等核心知识点，帮助你快速准备面试...</p>
+                        <a href="articles/interview-questions.html" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="categories/linux.html">Linux 系统常用命令速查表</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-06-05</span>
+                            <span><i class="fa fa-folder"></i> <a href="categories/linux.html">Linux</a></span>
+                            <span><i class="fa fa-eye"></i> 342 阅读</span>
+                        </div>
+                        <p class="article-excerpt">整理了Linux系统中最常用的文件操作、进程管理、网络配置、系统监控等命令，附带详细用法说明和示例，方便随时查阅...</p>
+                        <a href="categories/linux.html" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="categories/golang.html">Go 语言并发编程入门</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-06-01</span>
+                            <span><i class="fa fa-folder"></i> <a href="categories/golang.html">Golang</a></span>
+                            <span><i class="fa fa-eye"></i> 189 阅读</span>
+                        </div>
+                        <p class="article-excerpt">Go语言以其强大的并发特性著称，本文介绍了Goroutine、Channel、WaitGroup等核心并发原语的使用方法和最佳实践...</p>
+                        <a href="categories/golang.html" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 侧边栏 -->
+                <div class="sidebar">
+                    <!-- 博主信息 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">关于博主</h3>
+                        <div class="author-info">
+                            <img src="https://picsum.photos/id/1005/100/100" alt="博主头像" class="author-avatar">
+                            <p class="author-name">刘泽翰</p>
+                            <p class="author-desc">东华理工大学人工智能与信息工程学院学生，热爱技术，专注于C++、Linux和嵌入式开发</p>
+                        </div>
+                    </div>
+
+                    <!-- 文章分类 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">文章分类</h3>
+                        <ul class="category-list">
+                            <li><a href="categories/cpp.html">C++ <span class="count">(12)</span></a></li>
+                            <li><a href="categories/linux.html">Linux <span class="count">(8)</span></a></li>
+                            <li><a href="categories/golang.html">Golang <span class="count">(5)</span></a></li>
+                            <li><a href="categories/qt.html">QT <span class="count">(4)</span></a></li>
+                            <li><a href="categories/embedded.html">嵌入式 <span class="count">(6)</span></a></li>
+                            <li><a href="categories/life.html">生活随笔 <span class="count">(3)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 友情链接（任务书要求） -->
+                    <div class="widget card">
+                        <h3 class="widget-title">友情链接</h3>
+                        <ul class="link-list">
+                            <li><a href="https://www.ecut.edu.cn/" target="_blank">东华理工大学</a></li>
+                            <li><a href="https://leetcode.cn/" target="_blank">力扣 LeetCode</a></li>
+                            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+        <!-- 底部区域 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>© 2026 刘泽翰的技术博客. All rights reserved.</p>
+                    <p>学号：2024211349 | 姓名：刘泽翰</p>
+                </div>
+                <div class="footer-right">
+                    <p>本站已安全运行：<span id="run-time">0</span> 天</p>
+                    <p>Powered by HTML + CSS + JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- 引入全局脚本 -->
+    <script src="js/main.js"></script>
+</body>
+</html>

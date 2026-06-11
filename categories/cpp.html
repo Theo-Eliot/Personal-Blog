@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 修改点1：页面标题 -->
+    <title>C++技术 - 刘泽翰的技术博客</title>
+    <!-- 子目录页面路径：有../ -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="../index.html">
+                        <span class="logo-text">刘泽翰的技术博客</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="../index.html" class="nav-link">
+                                <i class="fa fa-home"></i> 首页
+                            </a>
+                        </li>
+                        <!-- 修改点2：给分类导航项添加active类 -->
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link active">
+                                <i class="fa fa-folder-open"></i> 分类 <i class="fa fa-caret-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <!-- 子目录页面路径：没有../ -->
+                                <li><a href="cpp.html">C++</a></li>
+                                <li><a href="linux.html">Linux</a></li>
+                                <li><a href="golang.html">Golang</a></li>
+                                <li><a href="qt.html">QT</a></li>
+                                <li><a href="embedded.html">嵌入式</a></li>
+                                <li><a href="life.html">生活随笔</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../archive.html" class="nav-link">
+                                <i class="fa fa-archive"></i> 归档
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../about.html" class="nav-link">
+                                <i class="fa fa-user"></i> 关于我
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../privacy.html" class="nav-link">
+                                <i class="fa fa-shield"></i> 隐私政策
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+                <main class="main-content">
+        <div class="container">
+            <!-- 分类标题 -->
+            <div class="category-header card">
+                <h1 class="category-title">C++ 技术文章</h1>
+                <p class="category-desc">分享C++从入门到进阶的学习笔记、项目实战和最佳实践</p>
+            </div>
+
+            <!-- 内容布局：文章列表 + 侧边栏 -->
+            <div class="content-layout">
+                <!-- 文章列表 -->
+                <div class="article-list">
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="../articles/leetcode-notes.html">LeetCode 刷题笔记：双指针技巧总结</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-06-10</span>
+                            <span><i class="fa fa-eye"></i> 128 阅读</span>
+                        </div>
+                        <p class="article-excerpt">双指针是算法题中最常用的技巧之一，本文总结了快慢指针、左右指针、滑动窗口等常见双指针用法，并结合经典例题进行详细讲解...</p>
+                        <a href="../articles/leetcode-notes.html" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">C++17 新特性：std::filesystem 文件系统详解</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-05-28</span>
+                            <span><i class="fa fa-eye"></i> 256 阅读</span>
+                        </div>
+                        <p class="article-excerpt">C++17引入了标准文件系统库std::filesystem，本文详细介绍了文件和目录的增删改查操作，以及跨平台开发的注意事项...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">基于C++11的异步线程池实现</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-05-15</span>
+                            <span><i class="fa fa-eye"></i> 342 阅读</span>
+                        </div>
+                        <p class="article-excerpt">使用C++11的线程、互斥量、条件变量和future实现一个高效的异步线程池，支持任务提交和返回值获取...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">C++智能指针使用最佳实践</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-05-01</span>
+                            <span><i class="fa fa-eye"></i> 189 阅读</span>
+                        </div>
+                        <p class="article-excerpt">详细介绍unique_ptr、shared_ptr和weak_ptr的使用场景和注意事项，避免内存泄漏和悬空指针问题...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">Reactor模型高并发HTTP服务器开发</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-04-20</span>
+                            <span><i class="fa fa-eye"></i> 421 阅读</span>
+                        </div>
+                        <p class="article-excerpt">基于Epoll IO多路复用机制，实现一个Reactor模型的高并发HTTP服务器，支持GET和POST请求...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 侧边栏（复用首页侧边栏代码） -->
+                <div class="sidebar">
+                    <!-- 博主信息 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">关于博主</h3>
+                        <div class="author-info">
+                            <img src="https://picsum.photos/id/1005/100/100" alt="博主头像" class="author-avatar">
+                            <p class="author-name">刘泽翰</p>
+                            <p class="author-desc">东华理工大学人工智能与信息工程学院学生，热爱技术，专注于C++、Linux和嵌入式开发</p>
+                        </div>
+                    </div>
+
+                    <!-- 文章分类 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">文章分类</h3>
+                        <ul class="category-list">
+                            <li><a href="cpp.html">C++ <span class="count">(12)</span></a></li>
+                            <li><a href="linux.html">Linux <span class="count">(8)</span></a></li>
+                            <li><a href="golang.html">Golang <span class="count">(5)</span></a></li>
+                            <li><a href="qt.html">QT <span class="count">(4)</span></a></li>
+                            <li><a href="embedded.html">嵌入式 <span class="count">(6)</span></a></li>
+                            <li><a href="life.html">生活随笔 <span class="count">(3)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 友情链接 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">友情链接</h3>
+                        <ul class="link-list">
+                            <li><a href="https://www.ecut.edu.cn/" target="_blank">东华理工大学</a></li>
+                            <li><a href="https://leetcode.cn/" target="_blank">力扣 LeetCode</a></li>
+                            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>© 2026 刘泽翰的技术博客. All rights reserved.</p>
+                    <p>学号：2024211349 | 姓名：刘泽翰</p>
+                </div>
+                <div class="footer-right">
+                    <p>本站已安全运行：<span id="run-time">0</span> 天</p>
+                    <p>Powered by HTML + CSS + JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

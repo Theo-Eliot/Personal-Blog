@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 修改点1：页面标题 -->
+    <title>文章归档 - 刘泽翰的技术博客</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-text">刘泽翰的技术博客</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <i class="fa fa-home"></i> 首页
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">
+                                <i class="fa fa-folder-open"></i> 分类 <i class="fa fa-caret-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="categories/cpp.html">C++</a></li>
+                                <li><a href="categories/linux.html">Linux</a></li>
+                                <li><a href="categories/golang.html">Golang</a></li>
+                                <li><a href="categories/qt.html">QT</a></li>
+                                <li><a href="categories/embedded.html">嵌入式</a></li>
+                                <li><a href="categories/life.html">生活随笔</a></li>
+                            </ul>
+                        </li>
+                        <!-- 修改点2：给当前页面导航项添加active类 -->
+                        <li class="nav-item">
+                            <a href="archive.html" class="nav-link active">
+                                <i class="fa fa-archive"></i> 归档
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                <i class="fa fa-user"></i> 关于我
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="privacy.html" class="nav-link">
+                                <i class="fa fa-shield"></i> 隐私政策
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="content-layout">
+                <!-- 归档列表 -->
+                <div class="archive-list">
+                    <div class="card">
+                        <h1 class="archive-title">文章归档</h1>
+                        
+                        <!-- 2026年6月 -->
+                        <div class="archive-year">
+                            <h2>2026年6月</h2>
+                            <ul class="archive-month-list">
+                                <li>
+                                    <span class="archive-date">06-10</span>
+                                    <a href="articles/leetcode-notes.html">LeetCode 刷题笔记：双指针技巧总结</a>
+                                    <span class="archive-category"><a href="categories/cpp.html">C++</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">06-08</span>
+                                    <a href="articles/interview-questions.html">面试八股文：计算机网络核心知识点</a>
+                                    <span class="archive-category"><a href="categories/embedded.html">嵌入式</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">06-05</span>
+                                    <a href="categories/linux.html">Linux 系统常用命令速查表（2026版）</a>
+                                    <span class="archive-category"><a href="categories/linux.html">Linux</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">06-01</span>
+                                    <a href="categories/golang.html">Go 语言并发编程：Goroutine 与 Channel</a>
+                                    <span class="archive-category"><a href="categories/golang.html">Golang</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">06-01</span>
+                                    <a href="categories/life.html">我的大学学习生活感悟</a>
+                                    <span class="archive-category"><a href="categories/life.html">生活随笔</a></span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- 2026年5月 -->
+                        <div class="archive-year">
+                            <h2>2026年5月</h2>
+                            <ul class="archive-month-list">
+                                <li>
+                                    <span class="archive-date">05-28</span>
+                                    <a href="categories/cpp.html">C++17 新特性：std::filesystem 文件系统详解</a>
+                                    <span class="archive-category"><a href="categories/cpp.html">C++</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-28</span>
+                                    <a href="categories/qt.html">QT 入门教程：第一个 QT 程序</a>
+                                    <span class="archive-category"><a href="categories/qt.html">QT</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-25</span>
+                                    <a href="categories/linux.html">Shell 脚本编程入门到精通</a>
+                                    <span class="archive-category"><a href="categories/linux.html">Linux</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-25</span>
+                                    <a href="categories/golang.html">Go 语言标准库：net/http 包详解</a>
+                                    <span class="archive-category"><a href="categories/golang.html">Golang</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-25</span>
+                                    <a href="categories/embedded.html">STM32 串口通信详解</a>
+                                    <span class="archive-category"><a href="categories/embedded.html">嵌入式</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-18</span>
+                                    <a href="categories/life.html">读《聊斋志异》有感</a>
+                                    <span class="archive-category"><a href="categories/life.html">生活随笔</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-15</span>
+                                    <a href="categories/cpp.html">基于C++11的异步线程池实现</a>
+                                    <span class="archive-category"><a href="categories/cpp.html">C++</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-15</span>
+                                    <a href="categories/qt.html">QT 常用控件详解：按钮、标签、输入框</a>
+                                    <span class="archive-category"><a href="categories/qt.html">QT</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-10</span>
+                                    <a href="categories/linux.html">Linux 服务器安全配置指南</a>
+                                    <span class="archive-category"><a href="categories/linux.html">Linux</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">05-10</span>
+                                    <a href="categories/embedded.html">STM32 定时器使用指南</a>
+                                    <span class="archive-category"><a href="categories/embedded.html">嵌入式</a></span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- 2026年4月 -->
+                        <div class="archive-year">
+                            <h2>2026年4月</h2>
+                            <ul class="archive-month-list">
+                                <li>
+                                    <span class="archive-date">04-30</span>
+                                    <a href="categories/golang.html">Go 语言模块管理：Go Modules 详解</a>
+                                    <span class="archive-category"><a href="categories/golang.html">Golang</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-29</span>
+                                    <a href="categories/embedded.html">I2C 总线协议详解与 STM32 实现</a>
+                                    <span class="archive-category"><a href="categories/embedded.html">嵌入式</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-28</span>
+                                    <a href="categories/linux.html">Vim 编辑器高级使用技巧</a>
+                                    <span class="archive-category"><a href="categories/linux.html">Linux</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-20</span>
+                                    <a href="categories/cpp.html">C++智能指针使用最佳实践</a>
+                                    <span class="archive-category"><a href="categories/cpp.html">C++</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-20</span>
+                                    <a href="categories/qt.html">QT 信号与槽机制深度解析</a>
+                                    <span class="archive-category"><a href="categories/qt.html">QT</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-18</span>
+                                    <a href="categories/golang.html">使用 Go 语言开发一个简单的爬虫</a>
+                                    <span class="archive-category"><a href="categories/golang.html">Golang</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-16</span>
+                                    <a href="categories/embedded.html">嵌入式系统 FreeRTOS 移植教程</a>
+                                    <span class="archive-category"><a href="categories/embedded.html">嵌入式</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-15</span>
+                                    <a href="categories/linux.html">Docker 容器化部署实战</a>
+                                    <span class="archive-category"><a href="categories/linux.html">Linux</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-10</span>
+                                    <a href="categories/life.html">南昌的春天</a>
+                                    <span class="archive-category"><a href="categories/life.html">生活随笔</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-08</span>
+                                    <a href="categories/qt.html">使用 QT 开发一个简单的记事本程序</a>
+                                    <span class="archive-category"><a href="categories/qt.html">QT</a></span>
+                                </li>
+                                <li>
+                                    <span class="archive-date">04-01</span>
+                                    <a href="categories/cpp.html">Reactor模型高并发HTTP服务器开发</a>
+                                    <span class="archive-category"><a href="categories/cpp.html">C++</a></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 侧边栏（复用首页侧边栏代码） -->
+                <div class="sidebar">
+                    <div class="widget card">
+                        <h3 class="widget-title">关于博主</h3>
+                        <div class="author-info">
+                            <img src="https://picsum.photos/id/1005/100/100" alt="博主头像" class="author-avatar">
+                            <p class="author-name">刘泽翰</p>
+                            <p class="author-desc">东华理工大学人工智能与信息工程学院学生，热爱技术，专注于C++、Linux和嵌入式开发</p>
+                        </div>
+                    </div>
+
+                    <div class="widget card">
+                        <h3 class="widget-title">文章分类</h3>
+                        <ul class="category-list">
+                            <li><a href="categories/cpp.html">C++ <span class="count">(12)</span></a></li>
+                            <li><a href="categories/linux.html">Linux <span class="count">(8)</span></a></li>
+                            <li><a href="categories/golang.html">Golang <span class="count">(5)</span></a></li>
+                            <li><a href="categories/qt.html">QT <span class="count">(4)</span></a></li>
+                            <li><a href="categories/embedded.html">嵌入式 <span class="count">(6)</span></a></li>
+                            <li><a href="categories/life.html">生活随笔 <span class="count">(3)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="widget card">
+                        <h3 class="widget-title">友情链接</h3>
+                        <ul class="link-list">
+                            <li><a href="https://www.ecut.edu.cn/" target="_blank">东华理工大学</a></li>
+                            <li><a href="https://leetcode.cn/" target="_blank">力扣 LeetCode</a></li>
+                            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>© 2026 刘泽翰的技术博客. All rights reserved.</p>
+                    <p>学号：2024211349 | 姓名：刘泽翰</p>
+                </div>
+                <div class="footer-right">
+                    <p>本站已安全运行：<span id="run-time">0</span> 天</p>
+                    <p>Powered by HTML + CSS + JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

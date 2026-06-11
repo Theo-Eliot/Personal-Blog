@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 修改点1：页面标题 -->
+    <title>生活随笔 - 刘泽翰的技术博客</title>
+    <!-- 子目录页面路径：有../ -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="../index.html">
+                        <span class="logo-text">刘泽翰的技术博客</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="../index.html" class="nav-link">
+                                <i class="fa fa-home"></i> 首页
+                            </a>
+                        </li>
+                        <!-- 修改点2：给分类导航项添加active类 -->
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link active">
+                                <i class="fa fa-folder-open"></i> 分类 <i class="fa fa-caret-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <!-- 子目录页面路径：没有../ -->
+                                <li><a href="cpp.html">C++</a></li>
+                                <li><a href="linux.html">Linux</a></li>
+                                <li><a href="golang.html">Golang</a></li>
+                                <li><a href="qt.html">QT</a></li>
+                                <li><a href="embedded.html">嵌入式</a></li>
+                                <li><a href="life.html">生活随笔</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../archive.html" class="nav-link">
+                                <i class="fa fa-archive"></i> 归档
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../about.html" class="nav-link">
+                                <i class="fa fa-user"></i> 关于我
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../privacy.html" class="nav-link">
+                                <i class="fa fa-shield"></i> 隐私政策
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+                <main class="main-content">
+        <div class="container">
+            <!-- 分类标题 -->
+            <div class="category-header card">
+                <h1 class="category-title">生活随笔</h1>
+                <p class="category-desc">记录生活中的点滴感悟、读书心得和旅行见闻</p>
+            </div>
+
+            <!-- 内容布局：文章列表 + 侧边栏 -->
+            <div class="content-layout">
+                <!-- 文章列表 -->
+                <div class="article-list">
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">我的大学学习生活感悟</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-06-01</span>
+                            <span><i class="fa fa-eye"></i> 89 阅读</span>
+                        </div>
+                        <p class="article-excerpt">转眼间大学一年过去了，记录一下这一年来的学习和生活感悟...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">读《聊斋志异》有感</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-05-18</span>
+                            <span><i class="fa fa-eye"></i> 112 阅读</span>
+                        </div>
+                        <p class="article-excerpt">读完未删减版的《聊斋志异》，发现鬼、妖比人有温度，还你一个不一样的聂小倩...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">南昌的春天</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-04-10</span>
+                            <span><i class="fa fa-eye"></i> 76 阅读</span>
+                        </div>
+                        <p class="article-excerpt">南昌的春天总是来得那么突然，又走得那么匆忙，记录一下校园里的春天...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">关于学习编程的一些建议</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-03-25</span>
+                            <span><i class="fa fa-eye"></i> 156 阅读</span>
+                        </div>
+                        <p class="article-excerpt">作为一名计算机专业学生，分享一下我学习编程的经验和心得...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">第一次参加程序设计竞赛</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-03-12</span>
+                            <span><i class="fa fa-eye"></i> 93 阅读</span>
+                        </div>
+                        <p class="article-excerpt">记录一下第一次参加程序设计竞赛的经历和收获...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 侧边栏（复用首页侧边栏代码） -->
+                <div class="sidebar">
+                    <!-- 博主信息 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">关于博主</h3>
+                        <div class="author-info">
+                            <img src="https://picsum.photos/id/1005/100/100" alt="博主头像" class="author-avatar">
+                            <p class="author-name">刘泽翰</p>
+                            <p class="author-desc">东华理工大学人工智能与信息工程学院学生，热爱技术，专注于C++、Linux和嵌入式开发</p>
+                        </div>
+                    </div>
+
+                    <!-- 文章分类 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">文章分类</h3>
+                        <ul class="category-list">
+                            <li><a href="cpp.html">C++ <span class="count">(12)</span></a></li>
+                            <li><a href="linux.html">Linux <span class="count">(8)</span></a></li>
+                            <li><a href="golang.html">Golang <span class="count">(5)</span></a></li>
+                            <li><a href="qt.html">QT <span class="count">(4)</span></a></li>
+                            <li><a href="embedded.html">嵌入式 <span class="count">(6)</span></a></li>
+                            <li><a href="life.html">生活随笔 <span class="count">(3)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 友情链接 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">友情链接</h3>
+                        <ul class="link-list">
+                            <li><a href="https://www.ecut.edu.cn/" target="_blank">东华理工大学</a></li>
+                            <li><a href="https://leetcode.cn/" target="_blank">力扣 LeetCode</a></li>
+                            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>© 2026 刘泽翰的技术博客. All rights reserved.</p>
+                    <p>学号：2024211349 | 姓名：刘泽翰</p>
+                </div>
+                <div class="footer-right">
+                    <p>本站已安全运行：<span id="run-time">0</span> 天</p>
+                    <p>Powered by HTML + CSS + JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

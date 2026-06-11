@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 修改点1：页面标题 -->
+    <title>Linux技术 - 刘泽翰的技术博客</title>
+    <!-- 子目录页面路径：有../ -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="../index.html">
+                        <span class="logo-text">刘泽翰的技术博客</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="../index.html" class="nav-link">
+                                <i class="fa fa-home"></i> 首页
+                            </a>
+                        </li>
+                        <!-- 修改点2：给分类导航项添加active类 -->
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link active">
+                                <i class="fa fa-folder-open"></i> 分类 <i class="fa fa-caret-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <!-- 子目录页面路径：没有../ -->
+                                <li><a href="cpp.html">C++</a></li>
+                                <li><a href="linux.html">Linux</a></li>
+                                <li><a href="golang.html">Golang</a></li>
+                                <li><a href="qt.html">QT</a></li>
+                                <li><a href="embedded.html">嵌入式</a></li>
+                                <li><a href="life.html">生活随笔</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../archive.html" class="nav-link">
+                                <i class="fa fa-archive"></i> 归档
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../about.html" class="nav-link">
+                                <i class="fa fa-user"></i> 关于我
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../privacy.html" class="nav-link">
+                                <i class="fa fa-shield"></i> 隐私政策
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+                <main class="main-content">
+        <div class="container">
+            <!-- 分类标题 -->
+            <div class="category-header card">
+                <h1 class="category-title">Linux 技术文章</h1>
+                <p class="category-desc">分享 Linux 系统管理、Shell 编程和服务器运维的学习笔记</p>
+            </div>
+
+            <!-- 内容布局：文章列表 + 侧边栏 -->
+            <div class="content-layout">
+                <!-- 文章列表 -->
+                <div class="article-list">
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">Linux 系统常用命令速查表（2026版）</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-06-05</span>
+                            <span><i class="fa fa-eye"></i> 342 阅读</span>
+                        </div>
+                        <p class="article-excerpt">整理了Linux系统中最常用的100+个命令，涵盖文件操作、进程管理、网络配置、系统监控等，附带详细用法和示例...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">Shell 脚本编程入门到精通</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-05-22</span>
+                            <span><i class="fa fa-eye"></i> 287 阅读</span>
+                        </div>
+                        <p class="article-excerpt">从变量、循环、条件判断开始，一步步带你掌握Shell脚本编程，包含10个实用脚本案例...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">Linux 服务器安全配置指南</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-05-10</span>
+                            <span><i class="fa fa-eye"></i> 215 阅读</span>
+                        </div>
+                        <p class="article-excerpt">详细介绍Linux服务器的安全加固方法，包括防火墙配置、SSH安全、用户权限管理等...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">Vim 编辑器高级使用技巧</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-04-28</span>
+                            <span><i class="fa fa-eye"></i> 176 阅读</span>
+                        </div>
+                        <p class="article-excerpt">分享Vim编辑器的高级使用技巧和常用插件推荐，让你的编码效率提升10倍...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+
+                    <div class="article-item card">
+                        <h3 class="article-title">
+                            <a href="#">Docker 容器化部署实战</a>
+                        </h3>
+                        <div class="article-meta">
+                            <span><i class="fa fa-calendar"></i> 2026-04-15</span>
+                            <span><i class="fa fa-eye"></i> 309 阅读</span>
+                        </div>
+                        <p class="article-excerpt">从零开始学习Docker，掌握镜像制作、容器管理和Docker Compose编排工具...</p>
+                        <a href="#" class="read-more">阅读全文 <i class="fa fa-angle-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 侧边栏（复用首页侧边栏代码） -->
+                <div class="sidebar">
+                    <!-- 博主信息 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">关于博主</h3>
+                        <div class="author-info">
+                            <img src="https://picsum.photos/id/1005/100/100" alt="博主头像" class="author-avatar">
+                            <p class="author-name">刘泽翰</p>
+                            <p class="author-desc">东华理工大学人工智能与信息工程学院学生，热爱技术，专注于C++、Linux和嵌入式开发</p>
+                        </div>
+                    </div>
+
+                    <!-- 文章分类 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">文章分类</h3>
+                        <ul class="category-list">
+                            <li><a href="cpp.html">C++ <span class="count">(12)</span></a></li>
+                            <li><a href="linux.html">Linux <span class="count">(8)</span></a></li>
+                            <li><a href="golang.html">Golang <span class="count">(5)</span></a></li>
+                            <li><a href="qt.html">QT <span class="count">(4)</span></a></li>
+                            <li><a href="embedded.html">嵌入式 <span class="count">(6)</span></a></li>
+                            <li><a href="life.html">生活随笔 <span class="count">(3)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 友情链接 -->
+                    <div class="widget card">
+                        <h3 class="widget-title">友情链接</h3>
+                        <ul class="link-list">
+                            <li><a href="https://www.ecut.edu.cn/" target="_blank">东华理工大学</a></li>
+                            <li><a href="https://leetcode.cn/" target="_blank">力扣 LeetCode</a></li>
+                            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>© 2026 刘泽翰的技术博客. All rights reserved.</p>
+                    <p>学号：2024211349 | 姓名：刘泽翰</p>
+                </div>
+                <div class="footer-right">
+                    <p>本站已安全运行：<span id="run-time">0</span> 天</p>
+                    <p>Powered by HTML + CSS + JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

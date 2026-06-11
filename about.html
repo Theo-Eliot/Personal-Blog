@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 修改点1：页面标题 -->
+    <title>关于我 - 刘泽翰的技术博客</title>
+    <!-- 根目录页面路径：没有../ -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <!-- 根目录页面路径：没有../ -->
+                    <a href="index.html">
+                        <span class="logo-text">刘泽翰的技术博客</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <i class="fa fa-home"></i> 首页
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">
+                                <i class="fa fa-folder-open"></i> 分类 <i class="fa fa-caret-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <!-- 根目录页面路径：没有../ -->
+                                <li><a href="categories/cpp.html">C++</a></li>
+                                <li><a href="categories/linux.html">Linux</a></li>
+                                <li><a href="categories/golang.html">Golang</a></li>
+                                <li><a href="categories/qt.html">QT</a></li>
+                                <li><a href="categories/embedded.html">嵌入式</a></li>
+                                <li><a href="categories/life.html">生活随笔</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="archive.html" class="nav-link">
+                                <i class="fa fa-archive"></i> 归档
+                            </a>
+                        </li>
+                        <!-- 修改点2：给当前页面导航项添加active类 -->
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link active">
+                                <i class="fa fa-user"></i> 关于我
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="privacy.html" class="nav-link">
+                                <i class="fa fa-shield"></i> 隐私政策
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+                    <div class="about-container">
+                <!-- 个人基本信息卡片 -->
+                <div class="card about-card">
+                    <div class="about-header">
+                        <img src="https://picsum.photos/id/1005/200/200" alt="个人头像" class="about-avatar">
+                        <div class="about-info">
+                            <h1 class="about-name">刘泽翰</h1>
+                            <p class="about-title">东华理工大学 | 人工智能与信息工程学院</p>
+                            <p class="about-major">专业：人工智能 | 年级：2024级</p>
+                            <div class="about-contact">
+                                <p><i class="fa fa-envelope"></i> 邮箱：liuzehan@example.com</p>
+                                <p><i class="fa fa-github"></i> GitHub：github.com/liuzehan</p>
+                                <p><i class="fa fa-map-marker"></i> 籍贯：四川成都</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 技能栈卡片 -->
+                <div class="card skills-card">
+                    <h2 class="section-title">技能栈</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <h3>C/C++</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                            <span class="skill-level">熟练</span>
+                        </div>
+                        <div class="skill-item">
+                            <h3>Linux系统</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                            <span class="skill-level">熟练</span>
+                        </div>
+                        <div class="skill-item">
+                            <h3>嵌入式开发</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                            <span class="skill-level">掌握</span>
+                        </div>
+                        <div class="skill-item">
+                            <h3>QT框架</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                            <span class="skill-level">掌握</span>
+                        </div>
+                        <div class="skill-item">
+                            <h3>Golang</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                            <span class="skill-level">入门</span>
+                        </div>
+                        <div class="skill-item">
+                            <h3>Web前端</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                            <span class="skill-level">入门</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 个人经历与荣誉卡片 -->
+                <div class="card experience-card">
+                    <h2 class="section-title">个人经历与荣誉</h2>
+                    <div class="experience-list">
+                        <div class="experience-item">
+                            <h3>学院学生会创新部负责人</h3>
+                            <p class="experience-time">2025年9月 - 至今</p>
+                            <p>负责组织学院各类科技创新活动，带领团队完成多项赛事筹备工作，累计服务同学500余人次。</p>
+                        </div>
+                        <div class="experience-item">
+                            <h3>累计志愿服务时长52小时</h3>
+                            <p class="experience-time">2024年9月 - 至今</p>
+                            <p>参与校园疫情防控、社区服务、支教等多项志愿服务活动，被评为"优秀志愿者"。</p>
+                        </div>
+                        <div class="experience-item">
+                            <h3>校数学建模竞赛三等奖</h3>
+                            <p class="experience-time">2025年5月</p>
+                            <p>作为团队队长，完成数学建模题目"城市交通拥堵优化"，提交完整的建模报告和解决方案。</p>
+                        </div>
+                        <div class="experience-item">
+                            <h3>校级一等奖学金</h3>
+                            <p class="experience-time">2025年9月</p>
+                            <p>2024-2025学年学业成绩排名专业前5%，综合测评优秀，获得校级一等奖学金。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 自我评价卡片 -->
+                <div class="card evaluation-card">
+                    <h2 class="section-title">自我评价</h2>
+                    <p>我是一名热爱技术的计算机专业学生，对编程有着浓厚的兴趣，尤其擅长C++和Linux系统开发。我具有较强的学习能力和解决问题的能力，能够快速掌握新技术并应用到实际项目中。</p>
+                    <p>在团队工作中，我认真负责，善于沟通，能够很好地与团队成员协作完成任务。我积极参与各类科技创新活动和志愿服务，不断提升自己的综合素质。</p>
+                    <p>未来我希望能够从事嵌入式开发或后端开发相关工作，在技术领域不断深耕，成为一名优秀的软件工程师。</p>
+                </div>
+            </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>© 2026 刘泽翰的技术博客. All rights reserved.</p>
+                    <p>学号：2024211349 | 姓名：刘泽翰</p>
+                </div>
+                <div class="footer-right">
+                    <p>本站已安全运行：<span id="run-time">0</span> 天</p>
+                    <p>Powered by HTML + CSS + JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- 根目录页面路径：没有../ -->
+    <script src="js/main.js"></script>
+</body>
+</html>
